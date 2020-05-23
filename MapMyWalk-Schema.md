@@ -6,7 +6,13 @@
 | ------------- | -------- |--------- |
 | id           | integer   | not null, primary key |
 | username      | string   | not null, indexed, unique |
-| email         | string    | not null, indexed, unique |
+| email         | string   | not null, indexed, unique |
+| first_name    | string   | not null |
+| last_name     | string   | not null |
+| gender        | string   | not null |
+| weight        | integer  | not null |
+| height        | integer  | not null |
+| age           | integer  | not null |
 | password_digest| string   | not null |
 | session_token | string   | not null, indexed, unique |
 | created_at     | datetime | not null |
@@ -48,6 +54,12 @@
 | ----------- | --------- | ------- |
 | id          | integer   | not null, primary key |
 | walker_id   | integer   | not null, indexed, foreign key, unique |
+| name        | string    | not null |
+| map         | string    | not null |
+| start_lat   | decimal   | not null |
+| start_long  | decimal   | not null |
+| end_lat     | decimal   | not null |
+| end_long    | decimal   | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * walker_id references user
