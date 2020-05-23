@@ -65,3 +65,15 @@
 * favorite_walk_id references walk
 * walker_id references user
 * indexed on [:favorite_walk_id, :walker_id]
+
+# **friends**
+
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed, foreign key |
+| friend_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+* user_id references user
+* friend_id references user
