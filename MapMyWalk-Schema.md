@@ -54,7 +54,6 @@
 | ----------- | --------- | ------- |
 | id          | integer   | not null, primary key |
 | walker_id   | integer   | not null, indexed, foreign key, unique |
-| name        | string    | not null |
 | map         | string    | not null |
 | start_lat   | float     | not null |
 | start_long  | float     | not null |
