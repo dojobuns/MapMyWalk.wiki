@@ -59,6 +59,8 @@
 | start_long  | float     | not null |
 | end_lat     | float     | not null |
 | end_long    | float     | not null |
+| duration    | integer   | not null |
+| distance    | integer   | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * walker_id references user
@@ -84,7 +86,15 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed, foreign key |
 | friend_id   | integer   | not null, indexed, foreign key |
+| status      | string    | not null, default: 'pending' |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * user_id references user
 * friend_id references user
+
+# **status**
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | not null, primary key |
+| friending_id| integer   | not null, indexed, foreign key |
+| status      | string    | not null, default: 'pending' |
