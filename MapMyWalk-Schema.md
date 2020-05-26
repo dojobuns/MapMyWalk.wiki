@@ -56,10 +56,10 @@
 | walker_id   | integer   | not null, indexed, foreign key, unique |
 | name        | string    | not null |
 | map         | string    | not null |
-| start_lat   | decimal   | not null |
-| start_long  | decimal   | not null |
-| end_lat     | decimal   | not null |
-| end_long    | decimal   | not null |
+| start_lat   | float     | not null |
+| start_long  | float     | not null |
+| end_lat     | float     | not null |
+| end_long    | float     | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * walker_id references user
