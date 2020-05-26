@@ -91,11 +91,3 @@
 | updated_at  | datetime  | not null |
 * user_id references user
 * friend_id references user
-
-# **status**
-| Column Name | Data Type | Details |
-| ----------- | --------- | ------- |
-| id          | integer   | not null, primary key |
-| friending_id| integer   | not null, indexed, foreign key |
-| status      | string    | not null, default: 'pending' |
-* friending_id references friends
