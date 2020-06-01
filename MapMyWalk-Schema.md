@@ -27,7 +27,7 @@
 | ----------- | --------- | ------- |
 | id        | integer | not null, primary key |
 | cheerer_id | integer    | not null, indexed |
-| post_id (review 3) | integer | not null, indexed, foreign key |
+| post_id **(review 3)** | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * cheerer_id references user
@@ -40,7 +40,7 @@
 | ----------- | --------- | ------- |
 | id          | integer   | not null, primary key |
 | commenter_id     | integer   | not null, indexed, foreign key |
-| post_id (review 3)    | integer   | not null, indexed, foreign key |
+| post_id **(review 3)**    | integer   | not null, indexed, foreign key |
 | body        | string    | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
