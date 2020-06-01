@@ -25,10 +25,13 @@ The following routes will render the components on the page in the main componen
 
 * `/users/:userId`
   * ProfileComponent
+    * PostItem (review 3)
+      * CommentIndex (review 3)
+      * CommentForm (review 3)
   * WalkIndex
     * WalkIndexItem
   * UserDashboard
-    * WalkIndex
+    * PostIndex
 
 * `/walks`
   * WalkIndex
@@ -43,13 +46,22 @@ The following routes will render the components on the page in the main componen
 * `/walks/:walkId/edit`
   * WalkForm
 
-* `/walks/:walkId/comments`
+* `/users/:userId/posts` (review 3)
+  * PostIndex
+
+* `/posts/new` (review 3)
+  * PostForm
+
+* `/users/:userId/posts/:postId/edit` (review 3)
+  * PostForm
+
+* `/users/:userId/posts/:postId/comments` (review 3)
   * CommentIndex
 
-* `/walks/:walkId/comments/new`
+* `/users/:userId/posts/:postId/comments/new` (review 3)
   * CommentForm
 
-* `/walks/:walkId/comments/edit`
+* `/users/:userId/posts/:postId/comments/edit` (review 3)
   * CommentForm
 
 * `/favorite_walks`
