@@ -31,8 +31,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * cheerer_id references user
-* walk_id references walk
-* indexed on [:author_id, :walk_id]
+* post_id references walk
+* indexed on [:author_id, :post_id]
 
 # **comments**
 
@@ -40,13 +40,13 @@
 | ----------- | --------- | ------- |
 | id          | integer   | not null, primary key |
 | commenter_id     | integer   | not null, indexed, foreign key |
-| post_id     | integer   | not null, indexed, foreign key |
+| post_id (review 3)    | integer   | not null, indexed, foreign key |
 | body        | string    | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * commenter_id references user
-* walk_id references walk
-* indexed on [:commenter_id, :walk_id]
+* post_id references walk
+* indexed on [:commenter_id, :post_id]
 
 # **walks**
 
@@ -66,7 +66,7 @@
 * walker_id references user
 * indexed on walker_id
 
-# **posts**
+# **posts (review 3)**
 
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
