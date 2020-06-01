@@ -12,6 +12,8 @@
         age: "25",
         authoredCommentIds: [1,3],
         authoredWalkIds: [1],
+        cheeredPostIds: [1], **review 2**
+        favoritedWalks: [2], **review 2**
       },
       2: {
         id: 2,
@@ -25,19 +27,15 @@
           authoredCommentIds: [2],
           authoredWalkIds: [2],
           authoredPostIds: [1],
+          favoritedWalks: [2], **review 2**
       },
     posts: { **review 3**
       1: {
         id: 1,
         posterId: 2,
         walkId: 2,
-      }
-    }
-    cheers: {
-      1: {
-        id: 1,
-        cheererId: 1,
-        postId: 1  **review 3**
+        commentIds: [1,2,3],
+        cheererIds: [1],
       }
     },
     comments: {
@@ -68,7 +66,7 @@
         start_lat: 15.12423,
         start_long: 35.1241,
         end_lat: 16.13513,
-        end_long: 38.9539
+        end_long: 38.9539,
       }
       2: {
         id: 2,
@@ -77,17 +75,8 @@
         start_lat: 48.85664,
         start_long: 2.35223,
         end_lat: 47.12404,
-        end_long: 4.23890
-      }
-    },
-    favorite_walks: {
-      1: {
-        favoriterId: 1,
-        favoriteWalkId: 1
-      }
-      2: {
-        favoriterId: 2,
-        favoriteWalkId: 1
+        end_long: 4.23890,
+        favoriterIds: [1,2] **review 2**
       }
     },
     friends: {
