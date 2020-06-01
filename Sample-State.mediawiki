@@ -26,7 +26,7 @@
           authoredWalkIds: [2],
           authoredPostIds: [1],
       },
-    posts: {
+    posts: { **review 3**
       1: {
         id: 1,
         posterId: 2,
@@ -37,26 +37,26 @@
       1: {
         id: 1,
         cheererId: 1,
-        postId: 1
+        postId: 1  **review 3**
       }
     },
     comments: {
       1: {
         id: 1,
         commenterId: 1,
-        postId: 1,
+        postId: 1,  **review 3**
         body: 'Nice walk!'
       }
       2: {
         id: 2,
         commenterId: 2,
-        postId: 1,
+        postId: 1,  **review 3**
         body: 'ty!'
       }
       3: {
         id: 3,
         commenterId: 1,
-        postId: 1,
+        postId: 1,  **review 3**
         body: 'np'
       }
     },
