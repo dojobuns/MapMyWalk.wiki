@@ -24,34 +24,39 @@
           age: "20",
           authoredCommentIds: [2],
           authoredWalkIds: [2],
+          authoredPostIds: [1],
       },
+    posts: {
+      1: {
+        id: 1,
+        posterId: 2,
+        walkId: 2,
+      }
+    }
     cheers: {
       1: {
+        id: 1,
         cheererId: 1,
-        walkId: 2
-      },
-      2: {
-        cheererId: 2,
-        walkId: 1
+        postId: 1
       }
     },
     comments: {
       1: {
         id: 1,
         commenterId: 1,
-        walkId: 2,
+        postId: 1,
         body: 'Nice walk!'
       }
       2: {
         id: 2,
         commenterId: 2,
-        walkId: 2,
+        postId: 1,
         body: 'ty!'
       }
       3: {
         id: 3,
         commenterId: 1,
-        walkId: 2,
+        postId: 1,
         body: 'np'
       }
     },
