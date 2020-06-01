@@ -26,34 +26,34 @@
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id        | integer | not null, primary key |
-| cheerer_id | integer    | not null, indexed , foreign key |
-| walk_id | integer | not null, indexed, foreign key |
+| cheerer_id | integer    | not null, indexed |
+| post_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * cheerer_id references user
 * walk_id references walk
-* indexed on [:author_id, :walk_id], unique: true
+* indexed on [:author_id, :walk_id]
 
 # **comments**
 
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id          | integer   | not null, primary key |
-| commenter_id     | integer   | not null, indexed, foreign key, unique |
-| walk_id     | integer   | not null, indexed, foreign key, unique |
+| commenter_id     | integer   | not null, indexed, foreign key |
+| post_id     | integer   | not null, indexed, foreign key |
 | body        | string    | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * commenter_id references user
 * walk_id references walk
-* indexed on [:commenter_id, :walk_id], unique: true
+* indexed on [:commenter_id, :walk_id]
 
 # **walks**
 
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id          | integer   | not null, primary key |
-| walker_id   | integer   | not null, indexed, foreign key, unique |
+| walker_id   | integer   | not null, indexed, foreign key |
 | map         | string    | not null |
 | start_lat   | float     | not null |
 | start_long  | float     | not null |
@@ -64,7 +64,22 @@
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * walker_id references user
-* indexed on walker_id, unique: true
+* indexed on walker_id
+
+# **posts**
+
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | not null, primary key |
+| walker_id   | integer   | not null, indexed, foreign key |
+| walk_id     | integer   | not null, indexed, foreign key |
+| title       | string    | not null |
+| body        | string    | |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+* walker_id references users
+* walk_id references walks
+* indexed on [:walker_id, :walk_id]
 
 # **favorite_walks**
 
